@@ -1,6 +1,6 @@
 # Auto Director
 
-ATEM Auto-Director is free, open-source software for automatically switching Blackmagic ATEM cameras based on who is speaking. Using individual microphone inputs from a multichannel audio interface, it detects active speakers and intelligently selects individual cameras, group shots, and wide shots.
+ATEM Auto Director is free, open-source software for automatically switching Blackmagic ATEM cameras based on who is speaking. Using individual microphone inputs from a multichannel audio interface, it detects active speakers and selects individual cameras, group shots, and wide shots.
 
 Designed for podcasts, interviews, panel discussions, and live productions, it includes configurable microphone thresholds, speaker priority, rapid conversation detection, crosstalk rejection, and automatic silence switching.
 
@@ -8,19 +8,17 @@ Unlike basic audio-triggered switchers, ATEM Auto-Director uses configurable dir
 
 Free for Windows. Open source under GPLv3.
 
-**[Download Auto Director 1.0](https://github.com/happybandit007/ATEM-Auto-Director/releases/tag/v1.0)**
-
 ![Auto Director main screen](main.png)
 
 ![Auto Director settings screen](settings.png)
 
 ## Download
 
-**[Download Auto Director 1.0 for Windows](https://github.com/happybandit007/ATEM-Auto-Director/releases/tag/v1.0)**
+**[Download ATEM Auto Director 1.0 for Windows]((https://github.com/happybandit007/ATEM-Auto-Director/releases/latest))**
 
 Download the installer from the Assets section of the release.
 
-## What differentiates Auto-Director?
+## Features
 
 | Feature | What the implementation does |
 | ----------------------------- | ------------------------------------------------------------------------------------------------- |
@@ -37,7 +35,7 @@ Download the installer from the Assets section of the release.
 
 ## Settings Reference
 
-Auto-Director includes hover-over information throughout the settings interface. The following guide explains what each setting controls and how changing it affects automatic camera switching.
+ATEM Auto Director includes hover-over information throughout the settings interface. The following guide explains what each setting controls and how changing it affects automatic camera switching.
 
 ### People and Their Cameras
 
@@ -58,7 +56,7 @@ A group shot is a camera angle that shows more than one person.
 - **Group Members:** Selects which people are visible in that camera angle.
 - **Also on Quick Turns:** Enables the group shot when its members exchange lines rapidly, even if they are not speaking at exactly the same time.
 
-When multiple people are speaking, Auto-Director selects the smallest configured group shot that includes everyone detected as speaking. If no suitable group shot exists, it uses the wide camera.
+When multiple people are speaking, ATEM Auto Director selects the smallest configured group shot that includes everyone detected as speaking. If no suitable group shot exists, it uses the wide camera.
 
 ### Wide and Silence Cameras
 
@@ -87,7 +85,7 @@ These settings control how quickly Auto-Director recognizes speech, handles over
 
 ### Configuration and Saving
 
-Auto-Director automatically saves changes to its local settings file.
+ATEM Auto Director automatically saves changes to its local settings file.
 
 - **Save setup as:** Exports the current microphone assignments, camera inputs, group shots, and directing settings to a JSON setup file.
 - **Open setup:** Loads a previously saved JSON setup file.
