@@ -1,6 +1,12 @@
 # Auto Director
 
-Automatically directs your Blackmagic ATEM production based on who is speaking. Uses individual microphone inputs to intelligently select camera angles, manage group shots, handle overlapping conversations, and return to a designated camera during silence. Includes configurable directing logic, microphone priority, crosstalk rejection, and timing controls. Free and open-source for Windows.
+ATEM Auto-Director is free, open-source software for automatically switching Blackmagic ATEM cameras based on who is speaking. Using individual microphone inputs from a multichannel audio interface, it detects active speakers and intelligently selects individual cameras, group shots, and wide shots.
+
+Designed for podcasts, interviews, panel discussions, and live productions, it includes configurable microphone thresholds, speaker priority, rapid conversation detection, crosstalk rejection, and automatic silence switching.
+
+Unlike basic audio-triggered switchers, ATEM Auto-Director uses configurable directing logic to determine which camera should be on air.
+
+Free for Windows. Open source under GPLv3.
 
 **[Download Auto Director 1.0](https://github.com/happybandit007/ATEM-Auto-Director/releases/tag/v1.0)**
 
@@ -122,3 +128,21 @@ Rehearse before a real show.
 Free and open source under GPLv3 (see LICENSE.txt). Not affiliated with Blackmagic Design or any audio equipment maker.
 
 Find it helpful? https://buymeacoffee.com/happybandit
+
+## Automatic Camera Switching for Blackmagic ATEM
+
+ATEM Auto-Director provides video-follows-audio (VFA) functionality for Blackmagic ATEM switchers.
+
+Instead of manually switching cameras during a podcast, interview, or panel discussion, the software monitors individual microphone channels and automatically selects the corresponding camera through the ATEM network connection.
+
+Features include:
+
+- Automatic camera switching based on active microphones.
+- Individual microphone-to-camera assignments.
+- Automatic group camera selection.
+- Multi-speaker and overlapping conversation detection.
+- Microphone bleed and crosstalk rejection.
+- Configurable speaker priority and switching delays.
+- Automatic wide or silence camera selection.
+
+ATEM Auto-Director is designed for productions using a Blackmagic ATEM switcher and a multichannel USB audio interface.
