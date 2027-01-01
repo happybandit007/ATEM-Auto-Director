@@ -1,12 +1,12 @@
-![Auto Director main screen](main.png)
-
-## Settings
-
-![Auto Director settings screen](settings.png)
-
 # Auto Director
 
 Automatically directs your Blackmagic ATEM production based on who is speaking. Uses individual microphone inputs to intelligently select camera angles, manage group shots, handle overlapping conversations, and return to a designated camera during silence. Includes configurable directing logic, microphone priority, crosstalk rejection, and timing controls. Free and open-source for Windows.
+
+**[Download Auto Director 1.0](https://github.com/happybandit007/ATEM-Auto-Director/releases/tag/v1.0)**
+
+![Auto Director main screen](main.png)
+
+![Auto Director settings screen](settings.png)
 
 ## Download
 
