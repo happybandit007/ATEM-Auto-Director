@@ -32,7 +32,8 @@ Audio Interfaces
 - RODECaster Pro
 
 ATEM Models
-- ATEM Mini Extreme ISO and ATEM Mini Pro. 
+- ATEM Mini Extreme ISO
+- ATEM Mini Pro. 
 
 Rehearse before a real show.
 
