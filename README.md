@@ -14,7 +14,7 @@ Free for Windows. Open source under GPLv3.
 
 ## Download
 
-**[Download ATEM Auto Director 1.0 for Windows]((https://github.com/happybandit007/ATEM-Auto-Director/releases/latest))**
+**[Download ATEM Auto Director 1.0 for Windows]([https://github.com/happybandit007/ATEM-Auto-Director/releases/latest])**
 
 Download the installer from the Assets section of the release.
 
