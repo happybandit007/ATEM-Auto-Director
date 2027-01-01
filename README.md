@@ -10,46 +10,72 @@ Switches your Blackmagic ATEM switchers automatically, based on who is talking. 
 
 ## What differentiates Auto-Director?
 
-Intelligent group-shot selection
+| Feature | What the implementation does |
+| ----------------------------- | ------------------------------------------------------------------------------------------------- |
+| Per-person microphone mapping | Assigns each person a name, audio channel, threshold, and ATEM input. |
+| Per-person priority | Keeps a priority person's own camera when multiple people speak, except during rapid turn-taking. |
+| Custom group shots | Lets you define which people appear in each group camera. |
+| Smallest suitable group | Selects the smallest configured group that includes everyone currently speaking. |
+| Quick conversation detection | Tracks recent speaker changes and can select a group shot for rapid exchanges. |
+| Crosstalk handling | Uses a configurable level margin below the loudest mic to reject quieter microphone bleed. |
+| Independent silence camera | Allows a separate camera to be selected when nobody is speaking. |
+| Timing controls | Configures attack, release, overlap, minimum shot length, and silence delay. |
+| Manual override | Detects an unexpected program-output change and pauses automation. |
+| Configuration profiles | Saves and loads settings so a production setup can be reused. |
 
-- When multiple people speak, it can select a configured group camera. It chooses the smallest group shot that includes everyone speaking, rather than automatically defaulting to a wide shot.
+## Settings Reference
 
+Auto-Director includes hover-over information throughout the settings interface. The following guide explains what each setting controls and how changing it affects automatic camera switching.
 
-Rapid conversation detection
+### People and Their Cameras
 
-- It recognizes quick back-and-forth exchanges and can switch to a two-person shot even when both people aren't speaking simultaneously.
+Each person has an individual microphone and camera assignment.
 
+- **Name:** Identifies the person in the interface.
+- **Camera Input:** Selects the ATEM input assigned to that person's camera.
+- **USB Channel:** Selects the audio interface channel connected to that person's microphone.
+- **Microphone Threshold (dB):** Sets the minimum audio level required for a microphone to count as active. Raise the threshold if background noise or microphone bleed causes unwanted camera cuts. Lower it if normal speech is not detected reliably.
+- **Priority:** When multiple people speak, a person with priority enabled can retain their own camera instead of automatically switching to a group shot. Rapid turn-taking can override this priority behavior.
 
-Microphone bleed rejection
+### Group Shots
 
-- It compares each microphone against the loudest microphone and applies an adjustable bleed margin. This helps prevent someone else's voice bleeding into a nearby microphone from triggering the wrong camera.
+A group shot is a camera angle that shows more than one person.
 
+- **Group Name:** Identifies the group shot in the interface.
+- **Camera Input:** Selects the ATEM input assigned to the group camera.
+- **Group Members:** Selects which people are visible in that camera angle.
+- **Also on Quick Turns:** Enables the group shot when its members exchange lines rapidly, even if they are not speaking at exactly the same time.
 
-Individual microphone priority
+When multiple people are speaking, Auto-Director selects the smallest configured group shot that includes everyone detected as speaking. If no suitable group shot exists, it uses the wide camera.
 
-- You can give a microphone priority when multiple people are talking. This helps establish which camera wins when the conversation overlaps.
+### Wide and Silence Cameras
 
+- **Wide Camera:** The general fallback camera. It is also used when crosstalk is detected or no configured group shot can accommodate the active speakers.
+- **Silence Camera:** A separately configurable camera used when nobody is speaking for longer than the Quiet Wait setting. This does not have to be the same camera as the wide shot.
 
-Configurable directing timing
+### Timing and Audio Detection
 
-- Separate controls for minimum shot duration, speech detection, release time, overlap duration, and silence before returning to a designated camera.
+These settings control how quickly Auto-Director recognizes speech, handles overlapping conversations, and decides when to switch cameras.
 
+| Setting | What it does |
+| ----------------------------- | ------------------------------------------------------------------------------------------------- |
+| Shortest Shot | Minimum amount of time a camera stays on screen before another automatic cut is allowed. Increase this value to reduce frequent switching. |
+| Talk to Count | How long someone must speak before their microphone is considered active. Increase this value to prevent coughs, clicks, and brief noises from triggering camera cuts. |
+| Pause to Stop | How long a microphone must remain below its speaking threshold before the person is considered finished speaking. |
+| Overlap | How long multiple people must speak simultaneously before Auto-Director considers a group shot or crosstalk behavior. |
+| Quiet Wait | How long nobody must speak before the Silence Camera is selected. |
+| Bleed Margin | The allowable difference, in dB, between a microphone and the loudest microphone. Microphones significantly quieter than the loudest active microphone are treated as possible crosstalk rather than independent speakers. |
 
-Manual operator override
+### Manual Control and Automation
 
-- If someone changes the ATEM program output manually, automation pauses rather than immediately fighting the operator.
+- **AUTO / PAUSED:** Starts or pauses automatic camera switching. The spacebar can also toggle automation.
+- **Manual ATEM Override:** If the program output is changed manually while automation is running, Auto-Director pauses so it does not immediately fight the operator.
+- **Camera Selection:** The operator can manually select a camera from the interface.
+- **Reset to Defaults:** Restores the timing and bleed settings to their default values.
 
-Feature	What the implementation does
-Per-person microphone mapping	Assigns each person a name, audio channel, threshold, and ATEM input.
-Per-person priority	Keeps a priority person's own camera when multiple people speak, except during rapid turn-taking.
-Custom group shots	Lets you define which people appear in each group camera.
-Smallest suitable group	Selects the smallest configured group that includes everyone currently speaking.
-Quick conversation detection	Tracks recent speaker changes and can select a group shot for rapid exchanges.
-Crosstalk handling	Uses a configurable level margin below the loudest mic to reject quieter microphone bleed.
-Independent silence camera	Allows a separate camera to be selected when nobody is speaking.
-Timing controls	Configures attack, release, overlap, minimum shot length, and silence delay.
-Manual override	Detects an unexpected program-output change and pauses automation.
-Configuration profiles	Saves and loads setups as JSON files.
+### Configuration and Saving
+
+Auto-Director saves its settings locally so that microphone assignments, camera inputs, group shots, and timing adjustments can be reused. Keep a backup of the configuration file before making major changes.
 
 ## Get started
 
