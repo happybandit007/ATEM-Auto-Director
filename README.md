@@ -39,6 +39,18 @@ Manual operator override
 
 - If someone changes the ATEM program output manually, automation pauses rather than immediately fighting the operator.
 
+Feature	What the implementation does
+Per-person microphone mapping	Assigns each person a name, audio channel, threshold, and ATEM input.
+Per-person priority	Keeps a priority person's own camera when multiple people speak, except during rapid turn-taking.
+Custom group shots	Lets you define which people appear in each group camera.
+Smallest suitable group	Selects the smallest configured group that includes everyone currently speaking.
+Quick conversation detection	Tracks recent speaker changes and can select a group shot for rapid exchanges.
+Crosstalk handling	Uses a configurable level margin below the loudest mic to reject quieter microphone bleed.
+Independent silence camera	Allows a separate camera to be selected when nobody is speaking.
+Timing controls	Configures attack, release, overlap, minimum shot length, and silence delay.
+Manual override	Detects an unexpected program-output change and pauses automation.
+Configuration profiles	Saves and loads setups as JSON files.
+
 ## Get started
 
 1. Run **Auto Director Setup.exe**.
