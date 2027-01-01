@@ -146,3 +146,5 @@ Features include:
 - Automatic wide or silence camera selection.
 
 ATEM Auto-Director is designed for productions using a Blackmagic ATEM switcher and a multichannel USB audio interface.
+
+google-site-verification: google66790fc0cd6d6dc1.html
