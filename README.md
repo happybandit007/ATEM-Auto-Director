@@ -6,7 +6,38 @@
 
 # Auto Director
 
-Switches your Blackmagic ATEM cameras automatically, based on who is talking. Free for Windows.
+Switches your Blackmagic ATEM switchers automatically, based on who is talking. Uses your connected audio interface for audio to trigger transitions for your cameras. Free for Windows.
+
+## What differentiates Auto-Director?
+
+Intelligent group-shot selection
+
+- When multiple people speak, it can select a configured group camera. It chooses the smallest group shot that includes everyone speaking, rather than automatically defaulting to a wide shot.
+
+
+Rapid conversation detection
+
+- It recognizes quick back-and-forth exchanges and can switch to a two-person shot even when both people aren't speaking simultaneously.
+
+
+Microphone bleed rejection
+
+- It compares each microphone against the loudest microphone and applies an adjustable bleed margin. This helps prevent someone else's voice bleeding into a nearby microphone from triggering the wrong camera.
+
+
+Individual microphone priority
+
+- You can give a microphone priority when multiple people are talking. This helps establish which camera wins when the conversation overlaps.
+
+
+Configurable directing timing
+
+- Separate controls for minimum shot duration, speech detection, release time, overlap duration, and silence before returning to a designated camera.
+
+
+Manual operator override
+
+- If someone changes the ATEM program output manually, automation pauses rather than immediately fighting the operator.
 
 ## Get started
 
