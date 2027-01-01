@@ -29,10 +29,10 @@ Switches your Blackmagic ATEM cameras automatically, based on who is talking. Fr
 ## Tested with
 
 Audio Interfaces
-RODECaster Pro
+- RODECaster Pro
 
 ATEM Models
-ATEM Mini Extreme ISO and ATEM Mini Pro. 
+- ATEM Mini Extreme ISO and ATEM Mini Pro. 
 
 Rehearse before a real show.
 
