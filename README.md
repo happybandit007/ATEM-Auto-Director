@@ -1,4 +1,4 @@
-# Auto Director
+# ATEM Auto Director
 
 ATEM Auto Director is free, open-source software for automatically switching Blackmagic ATEM cameras based on who is speaking. Using individual microphone inputs from a multichannel audio interface, it detects active speakers and selects individual cameras, group shots, and wide shots.
 
@@ -14,7 +14,7 @@ Free for Windows. Open source under GPLv3.
 
 ## Download
 
-**[Download ATEM Auto Director 1.0 for Windows]([https://github.com/happybandit007/ATEM-Auto-Director/releases/latest])**
+**[Download ATEM Auto Director 1.0 for Windows](https://github.com/happybandit007/ATEM-Auto-Director/releases/latest)**
 
 Download the installer from the Assets section of the release.
 
@@ -117,7 +117,7 @@ Audio Interfaces
 
 ATEM Models
 - ATEM Mini Extreme ISO
-- ATEM Mini Pro. 
+- ATEM Mini Pro 
 
 Rehearse before a real show.
 
