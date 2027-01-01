@@ -1,3 +1,9 @@
+![Auto Director main screen](main.png)
+
+## Settings
+
+![Auto Director settings screen](settings.png)
+
 # Auto Director
 
 Switches your Blackmagic ATEM cameras automatically, based on who is talking. Free for Windows.
