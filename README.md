@@ -128,23 +128,3 @@ Rehearse before a real show.
 Free and open source under GPLv3 (see LICENSE.txt). Not affiliated with Blackmagic Design or any audio equipment maker.
 
 Find it helpful? https://buymeacoffee.com/happybandit
-
-## Automatic Camera Switching for Blackmagic ATEM
-
-ATEM Auto-Director provides video-follows-audio (VFA) functionality for Blackmagic ATEM switchers.
-
-Instead of manually switching cameras during a podcast, interview, or panel discussion, the software monitors individual microphone channels and automatically selects the corresponding camera through the ATEM network connection.
-
-Features include:
-
-- Automatic camera switching based on active microphones.
-- Individual microphone-to-camera assignments.
-- Automatic group camera selection.
-- Multi-speaker and overlapping conversation detection.
-- Microphone bleed and crosstalk rejection.
-- Configurable speaker priority and switching delays.
-- Automatic wide or silence camera selection.
-
-ATEM Auto-Director is designed for productions using a Blackmagic ATEM switcher and a multichannel USB audio interface.
-
-google-site-verification: google66790fc0cd6d6dc1.html
