@@ -81,7 +81,12 @@ These settings control how quickly Auto-Director recognizes speech, handles over
 
 ### Configuration and Saving
 
-Auto-Director saves its settings locally so that microphone assignments, camera inputs, group shots, and timing adjustments can be reused. Keep a backup of the configuration file before making major changes.
+Auto-Director automatically saves changes to its local settings file.
+
+- **Save setup as:** Exports the current microphone assignments, camera inputs, group shots, and directing settings to a JSON setup file.
+- **Open setup:** Loads a previously saved JSON setup file.
+
+This allows different production configurations to be saved and reused without rebuilding the setup each time.
 
 ## Get started
 
@@ -92,7 +97,7 @@ Auto-Director saves its settings locally so that microphone assignments, camera 
    - Choose your sound device and ATEM.
    - Add each person, assign their mic channel and their camera.
    - Add any group shots.
-5. Click **Done**, then **Paused** to start.
+5. Click **Done**, then click the **PAUSED** button to enable automatic camera switching. The button changes to **AUTO** when automation is running.
 
 ## If something isn't working
 
