@@ -15,13 +15,13 @@ Switches your Blackmagic ATEM cameras automatically, based on who is talking. Fr
 3. Put the computer and the ATEM on the same network.
 4. Open **Auto Director** and click the gear:
    - Choose your sound device and ATEM.
-   - Add each person, their mic channel and their camera.
+   - Add each person, assign their mic channel and their camera.
    - Add any group shots.
 5. Click **Done**, then **Paused** to start.
 
 ## If something isn't working
 
-- **Only 1 or 2 mics move:** turn on multitrack USB on your audio device, and pick its multichannel or ASIO entry.
+- **Only 1 or 2 mics move:** turn on multitrack USB on your audio device, and pick its multichannel or ASIO entry. You may need to consult the manual to see what USB channels line up with your physical channels.
 - **ATEM not connected:** check it is on the same network, and allow the app through the firewall.
 - **Wrong person triggers:** raise that mic's level setting (for example from -38 to -32).
 - **Windows warns you or blocks it:** the app is not code-signed. Only run it if you downloaded it from this page.
