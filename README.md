@@ -6,7 +6,7 @@
 
 # Auto Director
 
-Switches your Blackmagic ATEM switchers automatically, based on who is talking. Uses your connected audio interface for audio to trigger transitions for your cameras. Free for Windows.
+Automatically directs your Blackmagic ATEM production based on who is speaking. Uses individual microphone inputs to intelligently select camera angles, manage group shots, handle overlapping conversations, and return to a designated camera during silence. Includes configurable directing logic, microphone priority, crosstalk rejection, and timing controls. Free and open-source for Windows.
 
 ## What differentiates Auto-Director?
 
